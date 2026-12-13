@@ -1,0 +1,683 @@
+{
+  "summary": {
+    "total_pages": 6,
+    "total_links": 68,
+    "broken_links": 0,
+    "total_issues": 0,
+    "status": "PASS"
+  },
+  "pages": [
+    {
+      "page": "about.html",
+      "title": "关于平台 - 会员空间平台",
+      "meta_description": "了解会员空间平台的定位演进、数字化架构、私有化部署原则以及数据安全保障机制。",
+      "total_links": 10,
+      "broken_links": 0,
+      "issues": [],
+      "links": [
+        {
+          "source_page": "about.html",
+          "tag": "link",
+          "attr": "href",
+          "raw_url": "assets/style.css",
+          "resolved_target": "assets/style.css",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "about.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "about.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "spaces.html",
+          "resolved_target": "spaces.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "about.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "membership.html",
+          "resolved_target": "membership.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "about.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "events.html",
+          "resolved_target": "events.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "about.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "about.html",
+          "resolved_target": "about.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "about.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html",
+          "resolved_target": "join.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "about.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html",
+          "resolved_target": "join.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "about.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "about.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html",
+          "resolved_target": "join.html",
+          "status": "OK",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "page": "events.html",
+      "title": "产业活动与路演 - 会员空间平台",
+      "meta_description": "获取会员空间平台近期产业沙龙、项目路演、政策解读及会员企业交流会报名信息。",
+      "total_links": 11,
+      "broken_links": 0,
+      "issues": [],
+      "links": [
+        {
+          "source_page": "events.html",
+          "tag": "link",
+          "attr": "href",
+          "raw_url": "assets/style.css",
+          "resolved_target": "assets/style.css",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "events.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "events.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "spaces.html",
+          "resolved_target": "spaces.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "events.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "membership.html",
+          "resolved_target": "membership.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "events.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "events.html",
+          "resolved_target": "events.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "events.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "about.html",
+          "resolved_target": "about.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "events.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html",
+          "resolved_target": "join.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "events.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html#apply-form",
+          "resolved_target": "join.html#apply-form",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "events.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "spaces.html#meeting-rooms",
+          "resolved_target": "spaces.html#meeting-rooms",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "events.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "events.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "membership.html",
+          "resolved_target": "membership.html",
+          "status": "OK",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "title": "首页 - 会员空间平台 | 产业资源连接与企业办公服务",
+      "meta_description": "会员空间平台致力于为约 100 家会员企业提供办公空间运营、产业资源对接、商机流转及数字化协同服务。",
+      "total_links": 14,
+      "broken_links": 0,
+      "issues": [],
+      "links": [
+        {
+          "source_page": "index.html",
+          "tag": "link",
+          "attr": "href",
+          "raw_url": "assets/style.css",
+          "resolved_target": "assets/style.css",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "spaces.html",
+          "resolved_target": "spaces.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "membership.html",
+          "resolved_target": "membership.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "events.html",
+          "resolved_target": "events.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "about.html",
+          "resolved_target": "about.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html",
+          "resolved_target": "join.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html#apply-form",
+          "resolved_target": "join.html#apply-form",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "spaces.html#office-zones",
+          "resolved_target": "spaces.html#office-zones",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "membership.html#resource-matching",
+          "resolved_target": "membership.html#resource-matching",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "events.html#upcoming",
+          "resolved_target": "events.html#upcoming",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "about.html#architecture",
+          "resolved_target": "about.html#architecture",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "about.html",
+          "resolved_target": "about.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "index.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html",
+          "resolved_target": "join.html",
+          "status": "OK",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "page": "join.html",
+      "title": "入会申请与联系我们 - 会员空间平台",
+      "meta_description": "在线提交企业入会申请或预约实地参观会员空间平台，招商运营团队将在 1 个工作日内与您联系。",
+      "total_links": 11,
+      "broken_links": 0,
+      "issues": [],
+      "links": [
+        {
+          "source_page": "join.html",
+          "tag": "link",
+          "attr": "href",
+          "raw_url": "assets/style.css",
+          "resolved_target": "assets/style.css",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "join.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "join.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "spaces.html",
+          "resolved_target": "spaces.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "join.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "membership.html",
+          "resolved_target": "membership.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "join.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "events.html",
+          "resolved_target": "events.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "join.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "about.html",
+          "resolved_target": "about.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "join.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html",
+          "resolved_target": "join.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "join.html",
+          "tag": "form",
+          "attr": "action",
+          "raw_url": "#submit-receipt",
+          "resolved_target": "join.html#submit-receipt",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "join.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "spaces.html",
+          "resolved_target": "spaces.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "join.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "join.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "about.html",
+          "resolved_target": "about.html",
+          "status": "OK",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "page": "membership.html",
+      "title": "会员服务与权益 - 会员空间平台",
+      "meta_description": "了解会员空间平台提供的会员权益、商机对接流程、AI 辅助工具及知识库协同支持。",
+      "total_links": 11,
+      "broken_links": 0,
+      "issues": [],
+      "links": [
+        {
+          "source_page": "membership.html",
+          "tag": "link",
+          "attr": "href",
+          "raw_url": "assets/style.css",
+          "resolved_target": "assets/style.css",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "membership.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "membership.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "spaces.html",
+          "resolved_target": "spaces.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "membership.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "membership.html",
+          "resolved_target": "membership.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "membership.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "events.html",
+          "resolved_target": "events.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "membership.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "about.html",
+          "resolved_target": "about.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "membership.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html",
+          "resolved_target": "join.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "membership.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html#apply-form",
+          "resolved_target": "join.html#apply-form",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "membership.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "events.html#upcoming",
+          "resolved_target": "events.html#upcoming",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "membership.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "membership.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "about.html",
+          "resolved_target": "about.html",
+          "status": "OK",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "page": "spaces.html",
+      "title": "空间与工位 - 会员空间平台",
+      "meta_description": "查看会员空间平台的开放工位、独立办公室、路演大厅及多功能会议室配置与预约方式。",
+      "total_links": 11,
+      "broken_links": 0,
+      "issues": [],
+      "links": [
+        {
+          "source_page": "spaces.html",
+          "tag": "link",
+          "attr": "href",
+          "raw_url": "assets/style.css",
+          "resolved_target": "assets/style.css",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "spaces.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "spaces.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "spaces.html",
+          "resolved_target": "spaces.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "spaces.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "membership.html",
+          "resolved_target": "membership.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "spaces.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "events.html",
+          "resolved_target": "events.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "spaces.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "about.html",
+          "resolved_target": "about.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "spaces.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html",
+          "resolved_target": "join.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "spaces.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html#visit-booking",
+          "resolved_target": "join.html#visit-booking",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "spaces.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "membership.html#tier-benefits",
+          "resolved_target": "membership.html#tier-benefits",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "spaces.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "index.html",
+          "resolved_target": "index.html",
+          "status": "OK",
+          "reason": ""
+        },
+        {
+          "source_page": "spaces.html",
+          "tag": "a",
+          "attr": "href",
+          "raw_url": "join.html",
+          "resolved_target": "join.html",
+          "status": "OK",
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

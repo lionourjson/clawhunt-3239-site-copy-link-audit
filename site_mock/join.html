@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>入会申请与联系我们 - 会员空间平台</title>
+  <meta name="description" content="在线提交企业入会申请或预约实地参观会员空间平台，招商运营团队将在 1 个工作日内与您联系。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <strong>会员空间平台</strong>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="spaces.html">空间与工位</a>
+      <a href="membership.html">会员服务</a>
+      <a href="events.html">产业活动</a>
+      <a href="about.html">关于平台</a>
+      <a href="join.html">入会申请</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="apply-form">
+      <h1>入会申请与咨询</h1>
+      <p>请填写企业基本信息与需求方向，提交后由 S4-SITE 接口桩接收并同步至招商业务员工作台，工作人员将在 1 个工作日内联系您。</p>
+      <!-- S4-SITE 接口桩说明：生产环境提交至 /api/v1/site/applications，当前静态走查使用本地锚点回执 -->
+      <form action="#submit-receipt" method="get">
+        <p><label>企业名称：<input type="text" name="company_name" required></label></p>
+        <p><label>联系人：<input type="text" name="contact_name" required></label></p>
+        <p><label>联系电话：<input type="tel" name="phone" required></label></p>
+        <button class="btn" type="submit">提交申请</button>
+      </form>
+    </section>
+    <section id="visit-booking">
+      <h2>预约实地参观</h2>
+      <p>接待时间：周一至周五 09:00 - 18:00。如需提前了解空间格局，可先浏览 <a href="spaces.html">空间与工位介绍</a>。</p>
+    </section>
+    <section id="submit-receipt">
+      <h2>申请受理说明</h2>
+      <p>收到申请后系统将生成跟进工单，并通过短信或微信服务通知反馈审核进度。</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 会员空间平台 · <a href="index.html">返回首页</a> · <a href="about.html">关于平台</a></p>
+  </footer>
+</body>
+</html>

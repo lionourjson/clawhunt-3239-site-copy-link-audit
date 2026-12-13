@@ -1,0 +1,21 @@
+page,issue_id,category,priority,original_issue,suggestion,status
+index.html,COPY-001,absolute_claim,P0,初版含绝对化用语「第一」,替换为「从办公场地升级为产业资源连接平台」,resolved
+index.html,COPY-002,absolute_claim,P0,初版含绝对化用语「保证」「100%」,替换为「助力企业高效开展日常办公与跨界协作」,resolved
+index.html,COPY-003,spacing,P2,初版出现「CRM系统」「SOP工作台」缺空格,规范为「CRM 系统」「SOP 工作台」,resolved
+index.html,COPY-004,meta,P1,初版页面标题过短且缺 description,补全 title 与 meta description,resolved
+spaces.html,COPY-005,absolute_claim,P0,初版含绝对化用语「最优」「最低」,替换为客观空间与配置描述,resolved
+spaces.html,COPY-006,spacing,P2,初版数字与中文粘连「80人」「6间」「2间」,补充半角空格「80 人」「6 间」「2 间」,resolved
+spaces.html,COPY-007,punctuation,P2,初版出现连续重复句号「。。」,保留单个中文句号「。」,resolved
+spaces.html,COPY-008,meta,P1,核验页面 title 与 meta description 完整性,已补全并通过校验,resolved
+membership.html,COPY-009,absolute_claim,P0,初版含绝对化用语「唯一」,替换为「集成一组 AI 辅助工具」,resolved
+membership.html,COPY-010,spacing,P2,初版出现「AI辅助工具」「约100家」缺空格,规范为「AI 辅助工具」「约 100 家」,resolved
+membership.html,COPY-011,meta,P1,初版缺少 meta description,补充会员权益与商机对接摘要描述,resolved
+events.html,COPY-012,absolute_claim,P0,初版「第一季度」触发「第一」关键词告警,调整为「2026 年 Q1」,resolved
+events.html,COPY-013,placeholder,P0,初版活动回顾栏留有待补充预留文本,替换为正式静态活动回顾文案,resolved
+events.html,COPY-014,meta,P1,核验页面 title 与 meta description 完整性,已补全并通过校验,resolved
+about.html,COPY-015,absolute_claim,P0,初版含绝对化用语「最高」「保证」,替换为私有化部署与安全可控客观表述,resolved
+about.html,COPY-016,typo,P1,初版出现错别字「帐号」,统一修改为「账号」,resolved
+about.html,COPY-017,meta,P1,核验页面 title 与 meta description 完整性,已补全并通过校验,resolved
+join.html,COPY-018,absolute_claim,P0,初版含绝对化用语「最快」「保证」,替换为「工作人员将在 1 个工作日内联系您」,resolved
+join.html,COPY-019,spacing,P2,初版出现「1个工作日」「S4-SITE接口桩」缺空格,规范为「1 个工作日」「S4-SITE 接口桩」,resolved
+join.html,COPY-020,meta,P1,核验页面 title 与 meta description 完整性,已补全并通过校验,resolved
